@@ -4,7 +4,7 @@ description: Transform technical or scientific information into prose that is bo
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4703
+  version: 1.0.4704
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - poet-scientist-communication
